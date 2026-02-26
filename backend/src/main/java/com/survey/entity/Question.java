@@ -40,7 +40,7 @@ public class Question {
     @Column(nullable = false)
     private Integer orderIndex;
 
-    @Column(columnDefinition = "JSON")
+    @Column(columnDefinition = "TEXT")
     private String config;
 
     @Column(nullable = true)

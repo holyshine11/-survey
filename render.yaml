@@ -1,0 +1,35 @@
+databases:
+  - name: survey-db
+    plan: free
+    databaseName: survey
+    user: survey
+
+services:
+  - type: web
+    name: survey-app
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DB_HOST
+        fromDatabase:
+          name: survey-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: survey-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: survey-db
+          property: database
+      - key: DB_USERNAME
+        fromDatabase:
+          name: survey-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: survey-db
+          property: password
+      - key: PORT
+        value: 8080

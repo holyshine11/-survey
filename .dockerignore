@@ -1,0 +1,10 @@
+.git
+.claude
+docs
+*.md
+.gitignore
+.dockerignore
+.env
+backend/.gradle
+backend/build
+backend/.idea

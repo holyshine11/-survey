@@ -27,7 +27,7 @@ public class Form {
     @Column(columnDefinition = "TEXT")
     private String description;
 
-    @Column(columnDefinition = "JSON")
+    @Column(columnDefinition = "TEXT")
     private String settings;
 
     @Column(nullable = true)
