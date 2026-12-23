@@ -3,6 +3,7 @@ package com.survey.controller;
 import com.survey.service.AdminService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.context.annotation.Profile;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -10,6 +11,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 @Slf4j
+// 로그인 확인이 없는 전체 삭제 API라서 dev 프로필에서만 등록한다
+@Profile("dev")
 @RestController
 @RequestMapping("/api/admin")
 @RequiredArgsConstructor

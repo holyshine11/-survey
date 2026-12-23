@@ -691,7 +691,8 @@ DELETE /api/files/{fileMetadataId}
 DELETE /api/admin/reset
 ```
 > **주의**: 모든 폼, 질문, 응답, 파일 데이터가 삭제됩니다.
-> 운영 환경에서는 절대 사용하지 마세요.
+> `dev` 프로필에서만 열립니다. 그 밖의 환경에서는 `404`를 반환합니다.
+> 로컬 실행 : `SPRING_PROFILES_ACTIVE=dev ./gradlew bootRun`
 
 **Response** `200 OK`
 
